@@ -1,0 +1,12 @@
+{
+    "$schema": "https://json.schemastore.org/prettierrc",
+    "tabWidth": 4,
+    "printWidth": 150,
+    "singleQuote": true,
+    "trailingComma": "all",
+    "semi": false,
+    "endOfLine": "auto",
+    "vueIndentScriptAndStyle": true,
+    "htmlWhitespaceSensitivity": "ignore",
+    "arrowParens": "avoid"
+}

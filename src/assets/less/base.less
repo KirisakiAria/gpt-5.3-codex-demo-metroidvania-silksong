@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;600&display=swap');
+
+:root {
+    --bg: #040510;
+    --fg: #f6f8ff;
+    --accent: #6ee7ff;
+    --muted: #8d9fc9;
+    --panel: rgba(8, 10, 24, 0.75);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Space Grotesk', 'JetBrains Mono', system-ui, sans-serif;
+    background: radial-gradient(circle at 25% 20%, #142147, var(--bg) 65%);
+    color: var(--fg);
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background:
+        radial-gradient(circle at 20% 30%, rgba(103, 221, 255, 0.18), transparent 55%),
+        radial-gradient(circle at 80% 0%, rgba(255, 130, 210, 0.18), transparent 50%);
+    mix-blend-mode: screen;
+    opacity: 0.8;
+    z-index: -1;
+}
+
+#app {
+    min-height: 100vh;
+}
